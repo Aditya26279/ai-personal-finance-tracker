@@ -1,0 +1,13 @@
+.git/
+.venv/
+.model/
+node_modules/
+dist/
+.env
+*.sqlite3*
+*.log
+test-results/
+playwright-report/
+__pycache__/
+.pytest_cache/
+

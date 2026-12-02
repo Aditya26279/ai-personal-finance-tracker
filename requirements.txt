@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+sqlalchemy>=2,<3
+alembic>=1.15,<2
+psycopg[binary]>=3.2,<4
+PyJWT>=2.10,<3
+argon2-cffi>=23,<26
+numpy>=2.2,<3
+pandas>=2.2,<4
+scikit-learn>=1.6,<2
+joblib>=1.4,<2
+reportlab>=4.3,<5
+python-dotenv>=1,<2
+pytest>=8,<10
+httpx>=0.28,<1

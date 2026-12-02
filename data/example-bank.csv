@@ -1,0 +1,5 @@
+title,amount,kind,day,category,payment,description,notes,recurring,currency
+Swiggy order,640.00,expense,2026-11-26,Food and Dining,UPI,Dinner delivery,,false,INR
+Uber ride,385.00,expense,2026-11-27,Transportation,Digital Wallet,Station ride,,false,INR
+Monthly salary,87400.00,income,2026-11-01,Salary,Bank Transfer,Payroll,,false,INR
+Coffee,250.00,expense,2026-11-26,Food and Dining,Debit Card,Breakfast,,false,INR

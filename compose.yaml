@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: finwise
+      POSTGRES_USER: finwise
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Set a strong POSTGRES_PASSWORD}"
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U finwise -d finwise"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file: .env
+    environment:
+      DATABASE_URL: "${COMPOSE_DATABASE_URL:?Set a URL-encoded PostgreSQL connection URL}"
+      JWT_SECRET: "${JWT_SECRET:?Set JWT_SECRET}"
+    volumes:
+      - models:/data/model
+volumes:
+  postgres:
+  models:
+

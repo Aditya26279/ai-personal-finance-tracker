@@ -1,0 +1,17 @@
+{
+  "Food and Dining": ["Swiggy food delivery", "Zomato restaurant order", "Dominos pizza", "Starbucks coffee", "local cafe breakfast", "restaurant dinner"],
+  "Groceries": ["BigBasket groceries", "Blinkit vegetables", "DMart supermarket", "Zepto dairy", "weekly fruit market", "Reliance Fresh produce"],
+  "Shopping": ["Amazon purchase", "Flipkart electronics", "Myntra clothing", "Ajio footwear", "IKEA furniture", "Decathlon sportswear"],
+  "Transportation": ["Uber ride", "Ola taxi", "Rapido bike ride", "Metro fare", "Indian Oil petrol", "city bus pass"],
+  "Entertainment": ["Netflix subscription", "BookMyShow cinema", "Spotify music", "Disney Hotstar streaming", "PVR movie tickets", "concert admission"],
+  "Healthcare": ["Apollo pharmacy", "Practo doctor consultation", "Tata 1mg medicine", "hospital checkup", "dental treatment", "diagnostic blood test"],
+  "Education": ["Coursera course", "Udemy training", "college tuition", "school fees", "textbook purchase", "online learning lesson"],
+  "Rent and Housing": ["monthly rent", "apartment lease", "housing society maintenance", "landlord transfer", "home repair plumber", "rental deposit"],
+  "Electricity and Utilities": ["electricity bill", "BESCOM power payment", "water bill", "Jio broadband", "Indane gas cylinder", "Airtel internet bill"],
+  "Travel": ["MakeMyTrip hotel", "IndiGo flight", "IRCTC train booking", "Airbnb stay", "Cleartrip itinerary", "airport vacation booking"],
+  "Subscriptions": ["Adobe software subscription", "Google One cloud storage", "GitHub Pro membership", "iCloud monthly plan", "Microsoft 365 renewal", "Notion Plus subscription"],
+  "Insurance": ["LIC life insurance", "HDFC Ergo motor insurance", "Star Health premium", "Policybazaar policy payment", "car insurance renewal", "term coverage premium"],
+  "Investments": ["Zerodha investment", "Groww mutual fund", "SIP contribution", "stock brokerage", "index fund investment", "fixed deposit investment"],
+  "Salary": ["monthly salary", "company payroll", "salary credit", "employer wages", "monthly payslip deposit", "annual employer bonus"],
+  "Other": ["miscellaneous service", "community donation", "courier postage", "wedding gift", "charity payment", "passport application"]
+}

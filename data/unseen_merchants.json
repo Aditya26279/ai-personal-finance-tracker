@@ -1,0 +1,17 @@
+{
+  "Food and Dining": ["Third Wave coffee", "Barbeque Nation restaurant", "Faaso's dinner delivery"],
+  "Groceries": ["Nature's Basket groceries", "More supermarket vegetables", "Organic Mandya produce"],
+  "Shopping": ["Croma electronics purchase", "Nykaa beauty order", "Shoppers Stop clothing"],
+  "Transportation": ["Namma Yatri taxi ride", "Shell petrol payment", "BEST bus fare"],
+  "Entertainment": ["INOX movie tickets", "Sony LIV streaming", "YouTube Music"],
+  "Healthcare": ["Fortis hospital checkup", "Healthians diagnostic blood test", "MedPlus pharmacy medicine"],
+  "Education": ["upGrad online training", "school exam fees", "edX course enrollment"],
+  "Rent and Housing": ["NoBroker apartment rent", "resident welfare society maintenance", "ceiling repair plumber"],
+  "Electricity and Utilities": ["Tata Power electricity bill", "ACT broadband internet", "HP gas refill"],
+  "Travel": ["Akasa flight reservation", "OYO hotel stay", "redBus vacation ticket"],
+  "Subscriptions": ["Dropbox cloud storage", "Figma software subscription", "ChatGPT Plus monthly plan"],
+  "Insurance": ["Bajaj Allianz motor insurance", "Niva Bupa health premium", "ICICI Lombard policy"],
+  "Investments": ["Kuvera mutual fund", "ET Money SIP contribution", "Angel One brokerage"],
+  "Salary": ["wages paid by employer", "salary from work", "company performance bonus"],
+  "Other": ["Goonj community donation", "Blue Dart courier postage", "birthday gift"]
+}
